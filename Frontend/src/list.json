@@ -1,0 +1,83 @@
+[
+    {
+        "id":1,
+        "name":"Book1",
+        "title":"Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
+        "price":0,
+        "category":"Free",
+        "image":" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1TflCyfWDMNu6q7hVfgolfdYix7qE377UQ&s"
+    },
+    
+    {
+        "id":2,
+        "name":"Book2",
+        "title":"Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
+        "price":20,
+        "category":"Free2",
+        "image":" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1TflCyfWDMNu6q7hVfgolfdYix7qE377UQ&s"
+    },
+    
+    {
+        "id":3,
+        "name":"Book3",
+        "title":"Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
+        "price":30,
+        "category":"Free3",
+        "image":" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1TflCyfWDMNu6q7hVfgolfdYix7qE377UQ&s"
+    }
+    ,
+    
+    {
+        "id":4,
+        "name":"Book4",
+        "title":"Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
+        "price":40,
+        "category":"Free4",
+        "image":" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1TflCyfWDMNu6q7hVfgolfdYix7qE377UQ&s"
+    },
+    
+    {
+        "id":5,
+        "name":"Book5",
+        "title":"Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
+        "price":50,
+        "category":"Free_5",
+        "image":" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1TflCyfWDMNu6q7hVfgolfdYix7qE377UQ&s"
+    },
+    
+    {
+        "id":6,
+        "name":"Book6",
+        "title":"Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
+        "price":60,
+        "category":"Free_6",
+        "image":" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1TflCyfWDMNu6q7hVfgolfdYix7qE377UQ&s"
+    },
+    
+    {
+        "id":7,
+        "name":"Book7",
+        "title":"Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
+        "price":70,
+        "category":"Free_7",
+        "image":" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1TflCyfWDMNu6q7hVfgolfdYix7qE377UQ&s"
+    },
+    
+    {
+        "id":8,
+        "name":"Book8",
+        "title":"Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
+        "price":80,
+        "category":"Free8",
+        "image":" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1TflCyfWDMNu6q7hVfgolfdYix7qE377UQ&s"
+    },
+    
+    {
+        "id":9,
+        "name":"Book9",
+        "title":"Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,",
+        "price":90,
+        "category":"Free_9",
+        "image":" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1TflCyfWDMNu6q7hVfgolfdYix7qE377UQ&s"
+    }
+]
